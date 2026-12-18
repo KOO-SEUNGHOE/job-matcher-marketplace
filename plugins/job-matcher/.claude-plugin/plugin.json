@@ -1,0 +1,11 @@
+{
+  "name": "job-matcher",
+  "version": "1.0.0",
+  "description": "채용공고와 내 이력서 · 포트폴리오를 읽고 요건별 충족 여부 · 적합도 · 어필 포인트 · 부족 역량 · 예상 면접 질문을 보고하는 읽기 전용 채용 매칭 분석가 Agent",
+  "author": {
+    "name": "KOO-SEUNGHOE"
+  },
+  "homepage": "https://github.com/KOO-SEUNGHOE/job-matcher-marketplace",
+  "repository": "https://github.com/KOO-SEUNGHOE/job-matcher-marketplace",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "job-matcher-marketplace",
+  "description": "채용공고와 이력서를 나란히 놓고 적합도를 분석하는 job-matcher Agent",
+  "owner": {
+    "name": "KOO-SEUNGHOE"
+  },
+  "plugins": [
+    {
+      "name": "job-matcher",
+      "description": "채용공고 + 이력서 · 포트폴리오 → 요건별 매칭표 · 적합도 · 어필 포인트 · 보완 방법 · 예상 면접 질문 (읽기 전용 Agent)",
+      "source": "./plugins/job-matcher"
+    }
+  ]
+}
